@@ -82,7 +82,7 @@
     "@babel/runtime": "^7.17.9",
     "@types/signature_pad": "^2.3.0",
     "signature_pad": "^2.3.2",
-    "trim-canvas": "^0.1.0"
+    "trim-canvas": "^0.1.2"
   },
   "devDependencies": {
     "@agilgur5/tsconfig": "^0.0.1",

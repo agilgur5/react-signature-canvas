@@ -1,7 +1,10 @@
 import PropTypes from 'prop-types'
 import React, { Component } from 'react'
 import SignaturePad from 'signature_pad'
-import trimCanvas from 'trim-canvas'
+import * as TrimCanvasModule from 'trim-canvas'
+
+const trimCanvas: (canvas: HTMLCanvasElement) => HTMLCanvasElement =
+  (TrimCanvasModule as any).default || (TrimCanvasModule as any)
 
 export interface SignatureCanvasProps extends SignaturePad.SignaturePadOptions {
   canvasProps?: React.CanvasHTMLAttributes<HTMLCanvasElement>
