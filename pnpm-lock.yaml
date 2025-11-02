@@ -60,6 +60,9 @@ importers:
       '@testing-library/react':
         specifier: ^16.1.0
         version: 16.3.0(@testing-library/dom@10.4.1)(@types/react@19.2.2)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
+      '@types/babel__core':
+        specifier: ^7.20.5
+        version: 7.20.5
       '@types/prop-types':
         specifier: ^15.7.3
         version: 15.7.15
@@ -111,6 +114,9 @@ importers:
       ts-standard:
         specifier: ^11.0.0
         version: 11.0.0(@typescript-eslint/parser@4.33.0(eslint@7.32.0)(typescript@4.9.5))(typescript@4.9.5)
+      tslib:
+        specifier: ^2.8.1
+        version: 2.8.1
       typescript:
         specifier: ^4.6.3
         version: 4.9.5
